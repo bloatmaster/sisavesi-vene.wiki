@@ -1,5 +1,8 @@
 # Ovet
 
+## Tavoite 
+Fixata kulahtaneet ovet, ovenkarmit ja liukukiskot tolkun näköisiksi
+
 ## Työkalut
 - Epäkeskohiomakonekone 
 - Monitoimikone kolmiohiontapäällä ja sii 
@@ -8,11 +11,14 @@
 - Hengityssuojain
 - Korvatulpat
 - Juomavettä
-
+- Puupalikka
 
 # Tarvikkeet 
-- Owatrol 1
-- Owatrol 2
+- Owatrol 1 XX ltr
+- Owatrol 2 xx ltr
+- Pensseli 
+- Tärpättiä
+- Astia pensselin liottamiseksi
 - Nukkamaton rätti
 
 # Valmistelu
@@ -20,5 +26,5 @@
 - Hienohionta P120 
 - Kastelu, jotta tikut nousee
 - Hionta P180, jotta tikut nousee
-- 
+- Owatrol käsittely 15 mins välien
 
