@@ -13,4 +13,4 @@ Runko ja hytit ja pinnat metallia. Kannet ovat päällystetty puulla.
 - Kannen oikaisuun: ?
 
 # Ovet ja sisäpinnat
-- Käsitelty Owatrol
+- Käsitelty Owatrol 
