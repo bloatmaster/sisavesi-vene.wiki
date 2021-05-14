@@ -1,6 +1,6 @@
 # Tietoja
 
-Lady,rauhallinen kulkija on jo aikuisikään ehtinyt, ja sijaitsee sisävesillä.
+Shelady on aikuisikään ehtinyt rauhallinen kulkija ja sijaitsee sisävesillä.
 Runko ja hytit ja pinnat metallia. Kannet ovat päällystetty puulla. 
 
 # Takakansi
@@ -13,5 +13,4 @@ Runko ja hytit ja pinnat metallia. Kannet ovat päällystetty puulla.
 - Kannen oikaisuun: ?
 
 # Ovet ja sisäpinnat
-- Käsitelty Owatrol 1
-- 
+- Käsitelty Owatrol
